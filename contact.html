@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | LUMIÈRE Studio</title>
+    <meta name="description" content="Get in touch with Lumière Studio for your next project.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">Lumi<span>ère</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- SECTION 1: Page Header -->
+    <header class="page-header">
+        <h1>Let's Connect</h1>
+    </header>
+
+    <!-- SECTION 2: Form and Info -->
+    <section class="section">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2 class="section-title">Say Hello</h2>
+                <br><br>
+                <p style="color: var(--text-secondary); margin-bottom: 2rem;">Ready to bring your vision to life? Fill out the form or reach out directly.</p>
+                <div style="margin-bottom: 1rem;">
+                    <strong style="color: var(--accent-color);">Email</strong><br>
+                    <a href="mailto:hello@lumierestudio.com" style="color: white; text-decoration: none;">hello@lumierestudio.com</a>
+                </div>
+                <div>
+                    <strong style="color: var(--accent-color);">Phone</strong><br>
+                    <p>+33 1 40 20 50 50</p>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                    <div class="form-group">
+                        <input type="text" id="name" required>
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required>
+                        <label for="email">Email Address</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="project" required>
+                        <label for="project">Project Type (Photo, Video, etc.)</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="4" required></textarea>
+                        <label for="message">Project Details & Budget</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; border: none;">Submit Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: Locations -->
+    <section class="section bg-lighter">
+        <div class="section-header">
+            <h2 class="section-title">Global Presence</h2>
+        </div>
+        <div class="location-grid">
+            <div class="location-card">
+                <h3>Paris HQ</h3>
+                <p>128 Cinematic Ave<br>Le Marais District, 75003<br>France</p>
+            </div>
+            <div class="location-card">
+                <h3>New York Studio</h3>
+                <p>450 Broadway<br>SoHo, NY 10013<br>United States</p>
+            </div>
+            <div class="location-card">
+                <h3>London Office</h3>
+                <p>12 Shoreditch High St<br>Hackney, E1 6PG<br>United Kingdom</p>
+            </div>
+            <div class="location-card">
+                <h3>Tokyo Post-House</h3>
+                <p>Roppongi Hills<br>Minato City, 106-6108<br>Japan</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: Parallax Breaker -->
+    <section class="parallax-banner" style="background-image: url('assets/portfolio_1.png'); height: 40vh;">
+        <div class="parallax-content">
+            <h2 class="manifesto" style="color: white; font-size: 2.5rem;">We operate worldwide.</h2>
+        </div>
+    </section>
+
+    <!-- SECTION 5: FAQ -->
+    <section class="section">
+        <div class="section-header">
+            <h2 class="section-title">Pre-Inquiry FAQ</h2>
+        </div>
+        <div class="faq-container">
+            <div class="accordion">
+                <button class="accordion-header">What is your minimum engagement fee? <span style="color:var(--accent-color)">+</span></button>
+                <div class="accordion-content">
+                    <p>Our minimum engagement fee for commercial productions starts at $15,000 USD. For editorial photography, our day rates begin at $3,500.</p>
+                </div>
+            </div>
+            <div class="accordion">
+                <button class="accordion-header">How far in advance should we book? <span style="color:var(--accent-color)">+</span></button>
+                <div class="accordion-content">
+                    <p>We recommend reaching out at least 4-6 weeks prior to your desired principal photography dates to ensure proper pre-production and talent availability.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: Careers -->
+    <section class="section bg-darker text-center">
+        <h2 class="section-title">Join the Collective</h2>
+        <br><br>
+        <p style="max-width: 600px; margin: 0 auto; color: var(--text-secondary);">We are always looking for exceptional cinematographers, colorists, and producers to join our roster.</p>
+        <br>
+        <a href="mailto:careers@lumierestudio.com" class="btn btn-outline">View Openings</a>
+    </section>
+
+    <!-- SECTION 7: Newsletter -->
+    <section class="section bg-lighter text-center">
+        <h2 class="section-title">The Dispatch</h2>
+        <br>
+        <p style="color: var(--text-secondary); margin-bottom: 2rem;">Subscribe for behind-the-scenes content, gear reviews, and studio updates.</p>
+        <form style="max-width: 400px; margin: 0 auto; display: flex; gap: 1rem;">
+            <input type="email" placeholder="Your Email Address" style="flex: 1; background: transparent; border: 1px solid var(--border-color); color: white; padding: 1rem; border-radius: 4px;" required>
+            <button type="submit" class="btn btn-primary" style="padding: 1rem 1.5rem; border: none; border-radius: 4px;">Join</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="logo">Lumi<span>ère</span></div>
+        <p>&copy; 2026 Lumière Studio. All rights reserved.</p>
+        <div class="socials">
+            <a href="#">Instagram</a>
+            <a href="#">Vimeo</a>
+            <a href="#">Behance</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
